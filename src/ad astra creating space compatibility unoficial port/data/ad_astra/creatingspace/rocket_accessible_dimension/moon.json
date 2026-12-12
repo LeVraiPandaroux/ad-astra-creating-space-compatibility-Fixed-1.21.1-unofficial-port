@@ -1,6 +1,6 @@
 {
   "adjacentDimensions": {
-  "ad_astra:moon_orbit": {
+    "ad_astra:moon_orbit": {
       "deltaV": 300
     }
   },
